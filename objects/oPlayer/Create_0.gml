@@ -1,0 +1,21 @@
+xvel = 0;
+yvel = 0;
+accel = 0.25;
+topspd = 2.5;
+pushspd=1.5;
+level=1;
+fnt_Game = Font1;
+bgx=0;
+bgy=0;
+musicWait=0;
+musicStarted=false;
+respawnCooldown=0;
+prevGrounded=true;
+levelnames = ["The Essentials","Mind the Gap","Nevermind the Gap","Exit Stage Right","Up and Down and All Around","Boxes can be Pushed","Gettin' Fancy with it","Air Drop","???","???","???"]
+view_xport[0] = 0;
+view_yport[0] = 0;
+view_wport[0] = 320;
+view_hport[0] = 180;
+xScroll=16+352*(level-1)
+view_camera[0] = camera_create_view(xScroll, 16, view_wport[0], view_hport[0], 0);
+audio_play_sound(BGM1,0,true)
